@@ -506,7 +506,7 @@ This was a new feature, so there was no hole to prove first. The rules were buil
 - OpenAI Codex docs, read-only mode ("can inspect files, but it can't edit files or run commands without approval") (described in words; no URL in the logs).
 
 ## Appendix A: Evidence file list
-Evidence is in `2026-12-16_to_25_evidence.zip`, sorted by day. Each file name starts with the ET time it was captured.
+Evidence is in five zips (each under 25 MB), in time order: `2026-12-16_to_25_evidence-part1.zip` (Dec 16 – Dec 24 12:15), `part2` (Dec 24 12:25–13:22), `part3` (Dec 24 13:22–17:38), `part4` (Dec 24 17:47 – Dec 25 17:55), `part5` (Dec 25 17:58–21:40). Each file name starts with the ET time it was captured.
 
 ### Privacy edits
 - Blurred before sharing (browser address bars with project/deploy/account IDs, folder names, a typed email, Tailscale one-time login links and account name):
